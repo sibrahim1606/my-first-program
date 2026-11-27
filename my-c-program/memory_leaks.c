@@ -1,0 +1,29 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+void createLeak() {
+    int *ptr = malloc(sizeof(int));
+
+    if (ptr == NULL) {
+        printf("Memory allocation failed!\n");
+        return;
+    }
+
+    *ptr = 42;
+
+    printf("Inside function. The value is: %d\n", *ptr);
+    printf("Memory allocated at address: %p\n", (void*)ptr);
+
+    // Deliberate memory leak:
+    // We do not call free(ptr).
+}
+
+int main() {
+    printf("Calling function that leaks memory...\n");
+
+    createLeak();
+
+    printf("Function finished. The memory is now leaked.\n");
+
+    return 0;
+}

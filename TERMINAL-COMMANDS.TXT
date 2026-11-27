@@ -1,0 +1,157 @@
+1.WSL - enter ubuntu from powershell
+2.cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program
+
+
+
+
+
+
+week 2
+1.wsl
+2.cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week2-practical
+3.ls
+4.g++ score_calculator.cpp -o score_calculator
+5../score_calculator
+
+
+
+
+
+week 3
+1. wsl
+2.cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week3-practical
+3.g++ conditionals.cpp -o conditionals
+4../conditionals
+
+1.g++ nested.cpp -o nested
+2../nested
+
+1.g++ nested_simplified.cpp -o nested_simplified
+2../nested_simplified
+
+1.g++ menu_ifelse.cpp -o menu_ifelse
+2../menu_ifelse
+
+1.g++ menu_switch.cpp -o menu_switch
+2../menu_switch
+
+1.g++ grade_calculator.cpp -o grade_calculator
+2../grade_calculator
+
+
+
+
+
+
+
+
+week 4
+
+cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week4-loops
+
+g++ break_continue.cpp -o break_continue
+./break_continue
+
+g++ sum_numbers.cpp -o sum_numbers
+./sum_numbers
+
+g++ validation_while.cpp -o validation_while
+./validation_while
+
+g++ validation_dowhile.cpp -o validation_dowhile
+./validation_dowhile
+
+
+
+
+
+
+
+week 5
+g++ swap_by_value.cpp -o swap_by_value
+./swap_by_value
+
+g++ variable_scope.cpp -o variable_scope
+./variable_scope
+
+g++ recursion_factorial.cpp -o recursion_factorial
+./recursion_factorial
+
+g++ geometry_library.cpp -o geometry_library
+./geometry_library
+
+
+
+
+week 6
+cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week6-arrays
+
+g++ linear_search.cpp -o linear_search
+./linear_search
+
+g++ row_major.cpp -o row_major
+./row_major
+
+g++ cstring_version.cpp -o cstring_version
+./cstring_version
+
+g++ stdstring_version.cpp -o stdstring_version
+./stdstring_version
+
+g++ score_analyzer.cpp -o score_analyzer
+./score_analyzer
+
+
+
+week 7 
+
+cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week7-pointers
+
+g++ pointer_arithmetic.cpp -o pointer_arithmetic
+./pointer_arithmetic
+
+g++ pointers_vs_references.cpp -o pointers_vs_references
+./pointers_vs_references
+
+g++ memory_leaks.cpp -o memory_leaks
+./memory_leaks
+
+g++ memory_leaks_partB.cpp -o memory_leaks_partB
+./memory_leaks_partB
+
+g++ dynamic_array.cpp -o dynamic_array
+./dynamic_array
+
+
+
+week 9
+
+cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week9-inheritance
+
+g++ inheritance.cpp -o inheritance
+./inheritance
+
+g++ virtual_functions.cpp -o virtual_functions
+./virtual_functions
+
+g++ abstract_classes.cpp -o abstract_classes
+./abstract_classes
+
+g++ polymorphic_drawing.cpp -o polymorphic_drawing
+./polymorphic_drawing
+
+
+week 10 
+cd /mnt/c/Users/Administrator/OneDrive/Desktop/my-first-program/week10-files
+
+g++ file_io_basics.cpp -o file_io_basics
+./file_io_basics
+
+g++ unhandled_error.cpp -o unhandled_error
+./unhandled_error
+
+g++ return_vs_exception.cpp -o return_vs_exception
+./return_vs_exception
+
+g++ robust_csv.cpp -o robust_csv
+./robust_csv
